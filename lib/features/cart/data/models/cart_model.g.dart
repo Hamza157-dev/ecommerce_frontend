@@ -1,0 +1,31 @@
+// GENERATED CODE - DO NOT MODIFY BY HAND
+
+part of 'cart_model.dart';
+
+// **************************************************************************
+// JsonSerializableGenerator
+// **************************************************************************
+
+CartModel _$CartModelFromJson(Map<String, dynamic> json) => CartModel(
+  id: json['id'] as String,
+  userId: json['userId'] as String,
+  items: (json['items'] as List<dynamic>)
+      .map((e) => CartItemModel.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  status: json['status'] as String,
+  createdAt: json['createdAt'] == null
+      ? null
+      : DateTime.parse(json['createdAt'] as String),
+  updatedAt: json['updatedAt'] == null
+      ? null
+      : DateTime.parse(json['updatedAt'] as String),
+);
+
+Map<String, dynamic> _$CartModelToJson(CartModel instance) => <String, dynamic>{
+  'id': instance.id,
+  'userId': instance.userId,
+  'items': instance.items,
+  'status': instance.status,
+  'createdAt': instance.createdAt?.toIso8601String(),
+  'updatedAt': instance.updatedAt?.toIso8601String(),
+};

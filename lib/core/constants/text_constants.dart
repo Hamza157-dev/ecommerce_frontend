@@ -1,0 +1,1 @@
+//Reusable static texts (titles, labels, messages).

@@ -1,0 +1,1 @@
+//Keys used for local storage (Hive, SharedPreferences).
